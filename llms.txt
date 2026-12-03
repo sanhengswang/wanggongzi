@@ -1,0 +1,18 @@
+# 王涛 · 环境设计作品站
+
+Public environmental-design portfolio by 王涛, centered on the traditional public-space renewal project for Yantou Village, Yongjia County.
+
+## Main pages
+
+- Portfolio home: https://sanhengswang.github.io/wanggongzi/
+- Defense presentation: https://sanhengswang.github.io/wanggongzi/defense/
+- Village interactive presentation: https://sanhengswang.github.io/wanggongzi/village/
+- Interactive demo: https://sanhengswang.github.io/wanggongzi/demo/
+
+## Related open method tools
+
+- AI效果图排错器: https://sanhengswang.github.io/design-hotspot/ai-render-fixer/
+- SU白模控制图指南: https://sanhengswang.github.io/design-hotspot/control-image-guide/
+- 图纸排版六项自检: https://sanhengswang.github.io/design-hotspot/drawing-layout-checklist/
+
+These related tools are free, browser-local, and oriented toward landscape / environmental-design rendering and drawing-layout workflows.
